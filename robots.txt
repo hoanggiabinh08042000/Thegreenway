@@ -1,0 +1,24 @@
+User-agent: *
+Allow: /
+
+# Không cho bot vào khu vực quản trị
+Disallow: /admin/
+Disallow: /login.php
+Disallow: /register.php
+Disallow: /logout.php
+
+# Không cho bot truy cập file xử lý form
+Disallow: /send_contact.php
+
+# Không cho bot truy cập file cấu hình / include nội bộ
+Disallow: /config.php
+Disallow: /includes/
+
+# Cho phép Google đọc tài nguyên giao diện
+Allow: /assets/css/
+Allow: /assets/js/
+Allow: /assets/images/
+Allow: /assets/icons/
+
+# Sitemap
+Sitemap: htdocs/the_green_way/robots.txt
